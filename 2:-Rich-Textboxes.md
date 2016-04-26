@@ -1,5 +1,3 @@
-## 2: Rich Textbox
-
 A Rich textbox allows us to have a larger writing space with many more columns and rows. We first must initialize our rich textbox outside our `MainForm()`.  
 
 ```c#
