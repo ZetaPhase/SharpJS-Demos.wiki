@@ -22,4 +22,7 @@ label1 = new TextBox
 {
    Text = "This is a wonderful label.",
 }
-```
+```  
+Notice the comma after the text attribute of the label. Because we are using a collective format style of c#, we use commas instead of semicolons.
+
+
