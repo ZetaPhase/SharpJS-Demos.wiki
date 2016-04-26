@@ -15,7 +15,9 @@ Here I have just created a private label called "label1".
 
 Now, we can define the label inside our `MainForm()` like this:  
 
-`label1 = new TextBox
+```c#
+label1 = new TextBox
 {
    
-}`
+}
+```
