@@ -1,0 +1,1 @@
+Delegate Commands are used as event handlers typically for buttons. They are triggered by events such as a click of a button. If you have not seen the button tutorial I suggest you head over their before viewing this one.
