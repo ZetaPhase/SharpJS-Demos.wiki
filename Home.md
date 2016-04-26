@@ -1,3 +1,9 @@
 Welcome to the SharpJS-Demos wiki!
 
 For starters, you first need to download and set up the SharpJS framework, made by my great friend [0xFireball](https://github.com/0xFireball) from [ExaPhaser Industries](https://github.com/exaphaser) over at the **[official website](https://exaphaser.github.io/SharpJS)**.
+
+Head over to your IDE to start making your very own web application while coding in C#. Make a new project using Exaphaser.Webforms. Once you've done that make sure that SharpJS is included in your Nuget packages.
+
+## 1: Labels
+
+
