@@ -1,0 +1,31 @@
+To make your own label, you first want to initialize it outside your `MainForm()`.
+You can do this by adding the following line of code:   
+
+```c#
+private TextBox label1;
+```   
+
+Here I have just created a private label called "label1".  
+
+Now, we can define the label inside our `MainForm()` like this:  
+
+```c#
+label1 = new TextBox
+{
+Text = "This is a wonderful label.",
+}
+```  
+Notice the comma after the text attribute of the label. Because we are using a collective format style of c#, we use commas instead of semicolons.  
+
+After we have defined the label within our `MainForm()`, we can now put our label into the layout area. Make a new Layout:  
+
+```c#
+Controls = new Layout()
+{
+label1,
+}
+```  
+
+It's that simple. SharpJS intelligently lays out the label for us so you don't have to manually do it.  
+
+We have now made our very first label.  
