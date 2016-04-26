@@ -9,6 +9,13 @@ Head over to your IDE to start making your very own web application while coding
 To make your own label, you first want to initialize it outside your `MainForm()`.
 You can do this by adding the following line of code:   
 
-`private TextBox label1`   
+`private TextBox label1;`   
 
-Here I have just created a private label called "label1".
+Here I have just created a private label called "label1".  
+
+Now, we can define the label inside our `MainForm()` like this:  
+
+`label1 = new TextBox
+{
+   
+}`
