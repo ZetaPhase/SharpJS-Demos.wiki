@@ -6,4 +6,4 @@ Head over to your IDE to start making your very own web application while coding
 
 ## 1: Labels
 
-
+To make your own label, you first want to initialize it outside your `MainForm()`
